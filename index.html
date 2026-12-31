@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An offline Australian public holiday calendar by state and territory, with Fair Work payroll guidance and transparent source coverage.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>AU Public Holidays &amp; Payroll Calendar</title>
+<style>
+:root{--ink:#193c35;--muted:#65746d;--paper:#f6f7f2;--line:#dce3da;--green:#285c49;--pale:#e8f0e7;--amber:#a66820;--amberbg:#fff3db}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-underline-offset:4px}button,select{font:inherit;color:inherit}button,a,select{touch-action:manipulation}button{cursor:pointer}button:disabled{opacity:.35;cursor:default}:focus-visible{outline:3px solid #af7029;outline-offset:4px}.skip{position:absolute;left:20px;top:-80px;background:white;padding:12px;z-index:3}.skip:focus{top:12px}header{border-bottom:1px solid var(--line);background:#fff}nav{max-width:1400px;margin:auto;padding:22px 48px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:750;letter-spacing:-.6px;font-size:19px;display:flex;align-items:center;gap:11px}.logo{width:31px;height:31px;background:var(--green);color:white;border-radius:8px;display:grid;place-items:center;font-size:19px}.navlinks{display:flex;gap:29px;font-size:13px}.navlinks a{text-decoration:none}.snapshot{border:1px solid var(--line);border-radius:30px;padding:6px 12px;color:var(--muted);font-size:11px;letter-spacing:.04em}.snapshot:before{content:'●';color:#5c8962;margin-right:7px}main{max-width:1400px;margin:auto;padding:46px 48px 30px}.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--green)}.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:28px}h1{font-size:clamp(30px,3.3vw,46px);letter-spacing:-1.8px;line-height:1.16;font-weight:650;margin:12px 0 15px;max-width:770px}.intro p{color:var(--muted);margin:0;max-width:670px}.outline{background:white;border:1px solid #cdd8ce;border-radius:6px;padding:10px 17px;white-space:nowrap;font-size:13px}.notice{border:1px solid #e2d9ba;background:#fbf6e8;border-radius:7px;padding:13px 18px;font-size:12px;color:#6e603b;display:flex;gap:12px;margin-bottom:28px}.notice strong{white-space:nowrap}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}.calendar-card,.panel{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}.toolbar{padding:22px;display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line)}label{font-size:10px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--muted);display:block;margin-bottom:5px}select{border:1px solid var(--line);background:#fff;border-radius:5px;padding:8px 29px 8px 10px;font-size:12px;width:240px;max-width:100%}.switch{display:flex;background:var(--paper);padding:3px;border:1px solid var(--line);border-radius:6px}.switch button{background:transparent;border:0;font-size:12px;padding:7px 12px;border-radius:4px}.switch button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #193c351a;color:var(--green);font-weight:650}.monthbar{display:flex;justify-content:space-between;align-items:center;padding:23px 22px 18px}.monthbar h2{margin:0;font-size:21px;letter-spacing:-.5px}.monthnav{display:flex;gap:6px}.monthnav button{border:1px solid var(--line);background:white;border-radius:5px;min-width:34px;height:32px}.monthnav .reset{font-size:11px;padding:0 10px}.week{display:grid;grid-template-columns:repeat(7,1fr);padding:0 12px;color:var(--muted);font-size:10px;text-align:center;text-transform:uppercase;letter-spacing:.09em}.week span{padding:9px}.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));padding:0 12px 12px}.day{min-height:112px;padding:8px 5px;border-top:1px solid var(--line);border-right:1px solid #edf0e9;font-size:11px;min-width:0}.day:nth-child(7n){border-right:0}.day.weekend{background:#fafbf8}.day.empty{background:#fafbf8;color:#b3bcb2}.num{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-bottom:5px}.day.has-event .num{font-weight:750;color:var(--green)}.event{display:block;width:100%;border:0;border-left:2px solid #608a69;border-radius:3px;background:var(--pale);font-size:10px;text-align:left;line-height:1.35;padding:5px;margin-bottom:4px;overflow-wrap:anywhere}.event.part-day{background:var(--amberbg);border-color:#b27f38;color:#785321}.event.regional{background:#edf0f9;border-color:#7b86b5;color:#4d5c8b}.event small{display:block;font-size:8px;opacity:.8;margin-top:3px}.legend{padding:14px 22px;border-top:1px solid var(--line);display:flex;gap:20px;color:var(--muted);font-size:10px;flex-wrap:wrap}.dot{display:inline-block;width:7px;height:7px;background:#608a69;border-radius:2px;margin-right:6px}.dot.amber{background:#b27f38}.dot.blue{background:#7b86b5}.summary{padding:0 22px 16px;font-size:11px;color:var(--muted)}aside{display:grid;gap:18px}.panel{padding:23px}.payroll{background:var(--ink);color:white;border-color:var(--ink)}.panel h2{font-size:17px;letter-spacing:-.3px;line-height:1.4;margin:8px 0 12px}.panel p{font-size:12px;line-height:1.7;margin:0 0 16px}.payroll p{color:#d5e2da}.payroll .eyebrow{color:#b6d1ba}.panel a{font-size:12px}.panel .divider{border-top:1px solid #ffffff30;padding-top:16px}.mini-note{font-size:10px!important;color:#aebeb5!important;margin:16px 0 0!important}.panel .eyebrow{font-size:10px}.upcoming-item{display:flex;gap:13px;border-top:1px solid var(--line);padding:15px 0 0;margin-top:15px}.datebadge{min-width:40px;text-align:center;background:var(--paper);padding:5px;border-radius:4px;height:53px;font-size:9px;text-transform:uppercase}.datebadge b{display:block;font-size:21px;line-height:1.2}.upcoming-item h3{font-size:12px;margin:0 0 4px}.upcoming-item p{font-size:10px;color:var(--muted);margin:0}.sources{margin-top:38px;border-top:1px solid var(--line);padding-top:25px}.sources h2{font-size:18px;margin:0 0 5px;letter-spacing:-.4px}.sources>p{font-size:12px;color:var(--muted);margin-top:0}.source-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:17px}.source{border:1px solid var(--line);border-radius:7px;padding:17px;background:#ffffff88;font-size:12px}.source-head{display:flex;justify-content:space-between;gap:12px}.source p{color:var(--muted);font-size:11px;margin-bottom:0}.tag{font-size:9px;color:var(--green);background:var(--pale);padding:3px 6px;border-radius:3px;white-space:nowrap}.details{margin:22px;border:1px solid var(--line);border-radius:6px;padding:16px;background:var(--paper)}.details h3{font-size:16px;margin:0 0 8px}.details p{font-size:12px;margin:5px 0}.details[hidden]{display:none}.list{padding:0 22px}.list-row{border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:85px 1fr;gap:15px}.list-row h3{font-size:13px;margin:0}.list-row p{font-size:11px;color:var(--muted);margin:4px 0}.list-row time{font-size:12px;font-weight:650}.empty-message{padding:24px;color:var(--muted)}footer{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);margin-top:30px;padding:20px 0;font-size:10px;color:var(--muted)}.year-note{font-size:11px;color:var(--muted);margin-top:16px}noscript{display:block;padding:20px;border:1px solid var(--line)}@media(min-width:1450px){main{padding-top:55px}}@media(max-width:1050px){.workspace{grid-template-columns:minmax(0,1fr) 260px}main{padding:30px 24px}nav{padding:18px 24px}.day{min-height:100px}.event{font-size:9px}.intro{align-items:start}.navlinks{gap:16px}}@media(max-width:800px){.workspace{grid-template-columns:1fr}aside{grid-template-columns:1fr 1fr}.snapshot{display:none}.day{min-height:105px}.intro{display:block}.intro .outline{margin-top:18px}h1{letter-spacing:-1px}.notice{display:block}.notice strong{display:block;margin-bottom:4px}}@media(max-width:520px){main{padding:28px 14px 10px}nav{padding:16px}.brand{font-size:16px}.navlinks{font-size:11px;gap:12px}.logo{display:none}.toolbar{padding:16px;align-items:end;gap:8px}select{width:195px}.switch button{padding:7px 8px;font-size:11px}.monthbar{padding:18px 16px}.grid{padding:0 6px 6px}.week{padding:0 6px}.day{min-height:105px;padding:5px 2px}.event{font-size:8px;padding:4px 2px}.event small{font-size:7px}aside,.source-grid{grid-template-columns:1fr}.legend{gap:12px;padding:12px 16px}.summary{padding-left:16px}.panel{padding:20px}.source-head{display:block}.tag{display:inline-block;margin-top:6px}footer{display:block}footer span{display:block;margin-bottom:5px}}@media print{nav,.outline,.toolbar,.monthnav{display:none}.workspace{display:block}aside{display:block;margin-top:20px}.panel{margin-bottom:15px}.day{min-height:90px}.event{print-color-adjust:exact}.sources{break-inside:avoid}body{background:white}main{padding:0}.payroll{background:white;color:var(--ink)}.payroll p,.payroll .eyebrow{color:var(--ink)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to calendar</a>
+<header><nav aria-label="Main navigation"><a class="brand" href="#main" style="text-decoration:none"><span class="logo" aria-hidden="true">▦</span> Public Holiday Planner<span style="font-size:10px;color:#7c897e;font-weight:500;letter-spacing:.06em">AU</span></a><div class="navlinks"><a href="#calendar">Calendar</a><a href="#payroll">Payroll notes</a><a href="#sources">Sources</a></div><span class="snapshot">OFFLINE SNAPSHOT</span></nav></header>
+<main id="main">
+<div class="intro"><div><div class="eyebrow">Plan ahead. Pay with confidence.</div><h1>AU Public Holidays<br>&amp; Payroll Calendar</h1><p>A clearer view of public holidays across Australia.<br>Find your state, check the dates and prepare for your next pay run.</p></div><button class="outline" id="print">↗ &nbsp; Print calendar</button></div>
+<div class="notice"><strong>ⓘ &nbsp; A snapshot, not a full-year calendar</strong><span id="coverage"></span></div>
+<div class="workspace">
+<section class="calendar-card" id="calendar" aria-label="Public holiday calendar">
+<div class="toolbar"><div><label for="state">State or territory</label><select id="state"><option value="ALL">All states &amp; territories</option></select></div><div class="switch" aria-label="Calendar display"><button id="calendar-view" aria-pressed="true">▦ Calendar</button><button id="list-view" aria-pressed="false">☷ List</button></div></div>
+<div class="monthbar"><h2 id="month" aria-live="polite"></h2><div class="monthnav"><button id="prev" aria-label="Previous month">‹</button><button class="reset" id="reset">Dec 2026</button><button id="next" aria-label="Next month">›</button></div></div>
+<div id="calendar-content"></div><div id="details" class="details" hidden tabindex="-1"></div>
+<div class="legend"><span><i class="dot"></i>Full-day holiday</span><span><i class="dot amber"></i>Part-day holiday</span><span><i class="dot blue"></i>Regional holiday</span></div><div class="summary" id="summary" role="status"></div>
+</section>
+<aside><section class="panel payroll" id="payroll"><div class="eyebrow">↗ &nbsp; Payroll reminder</div><h2>A public holiday can<br>change the pay run.</h2><p id="payroll-note"></p><div class="divider"><p id="base-note"></p><a id="payroll-link" target="_blank" rel="noopener noreferrer">Fair Work penalty-rate guidance ↗</a><p class="mini-note">General guidance only. Specific rates are not supplied in this snapshot.</p></div></section><section class="panel"><div class="eyebrow">From the selected month</div><h2>Next on the calendar</h2><div id="upcoming"></div></section></aside>
+</div>
+<section class="sources" id="sources"><h2>Official sources. Clear limitations.</h2><p>Built from the supplied local files. No live updates or background connections.</p><div class="source-grid" id="source-rows"></div><p class="year-note" id="year-note"></p><details><summary style="font-size:12px;cursor:pointer">Substituted holidays &amp; payroll</summary><p class="year-note" id="substitution"></p></details></section>
+<noscript>JavaScript is needed to filter and display the calendar. The complete structured snapshot is available in <a href="data.json">data.json</a>. Coverage is limited to the supplied October 2026–January 2027 holiday list.</noscript>
+<footer><span>Public Holiday Planner · Australia</span><span id="snapshot-date"></span><span>Local data only · No tracking</span></footer>
+</main>
+<script type="application/json" id="page-data">{
+  "title": "AU Public Holidays & Payroll Calendar",
+  "fetched_at": "2026-12-31T06:14:30+00:00",
+  "coverage": {
+    "start": "2026-10-22",
+    "end": "2027-01-01",
+    "note": "Partial coverage: only holidays listed in the supplied Fair Work snapshot. Dates outside this list are unknown, not confirmed ordinary working days.",
+    "year_basis": "The source links to 2026 public holidays. October–December are assigned to 2026 and the following January to 2027; the listed weekdays agree."
+  },
+  "states": {
+    "ACT": "Australian Capital Territory",
+    "NSW": "New South Wales",
+    "NT": "Northern Territory",
+    "QLD": "Queensland",
+    "SA": "South Australia",
+    "TAS": "Tasmania",
+    "VIC": "Victoria",
+    "WA": "Western Australia"
+  },
+  "sources": [
+    {
+      "label": "fairwork_holidays",
+      "url": "https://www.fairwork.gov.au/employment-conditions/public-holidays",
+      "http_code": "200",
+      "bytes": 439670,
+      "sha256": "4f83f56c7dd85e7862fadb25781a3c46845cb863141f7567b1e09d190832c9cd",
+      "usable": true,
+      "stored_bytes": 200000,
+      "local_path": "data/fairwork_holidays.bin",
+      "stored_sha256": "274160fc795ca7b869f84a870bdd7eba4143779da0c7c1442e9a0d60e8c4a94c",
+      "name": "Fair Work Ombudsman",
+      "coverage": "Holiday dates and general payroll guidance; rolling list only. Stored snapshot is truncated to 200,000 bytes."
+    },
+    {
+      "label": "australia_gov",
+      "url": "https://www.australia.gov.au/",
+      "http_code": "200",
+      "bytes": 79978,
+      "sha256": "f88bc92f6041085d55eb741b11baa5f5faf81a9260641ac98e22d91cb2e2a123",
+      "usable": true,
+      "stored_bytes": 79978,
+      "local_path": "data/australia_gov.bin",
+      "stored_sha256": "f88bc92f6041085d55eb741b11baa5f5faf81a9260641ac98e22d91cb2e2a123",
+      "name": "Australian Government / myGov",
+      "coverage": "Government services landing page; no holiday dates or payroll rates supplied."
+    }
+  ],
+  "holidays": [
+    {
+      "date": "2026-10-22",
+      "state": "TAS",
+      "name": "Royal Hobart Show",
+      "note": "only observed in certain areas of the state, including Hobart",
+      "kind": "regional",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 22 October: Royal Hobart Show (only observed in certain areas of the state, including Hobart)"
+    },
+    {
+      "date": "2026-11-02",
+      "state": "TAS",
+      "name": "Recreation Day",
+      "note": "areas of the state that don’t observe Royal Hobart Regatta",
+      "kind": "regional",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 2 November: Recreation Day (areas of the state that don’t observe Royal Hobart Regatta)"
+    },
+    {
+      "date": "2026-11-03",
+      "state": "VIC",
+      "name": "Melbourne Cup",
+      "note": "some regional areas in Victoria hold the Melbourne Cup public holiday on a different date",
+      "kind": "regional",
+      "source": "fairwork_holidays",
+      "source_text": "Tuesday 3 November: Melbourne Cup (some regional areas in Victoria hold the Melbourne Cup public holiday on a different date)"
+    },
+    {
+      "date": "2026-12-24",
+      "state": "NT",
+      "name": "Christmas Eve",
+      "note": "from 7 pm to midnight",
+      "kind": "part-day",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 24 December: Christmas Eve (from 7 pm to midnight)"
+    },
+    {
+      "date": "2026-12-24",
+      "state": "QLD",
+      "name": "Christmas Eve",
+      "note": "from 6 pm to midnight",
+      "kind": "part-day",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 24 December: Christmas Eve (from 6 pm to midnight)"
+    },
+    {
+      "date": "2026-12-24",
+      "state": "SA",
+      "name": "Christmas Eve",
+      "note": "from 7 pm to midnight",
+      "kind": "part-day",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 24 December: Christmas Eve (from 7 pm to midnight)"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "ACT",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "NSW",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "NT",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "QLD",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "SA",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "TAS",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "VIC",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "WA",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "ACT",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "NSW",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "NT",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "QLD",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "SA",
+      "name": "Proclamation Day holiday",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Proclamation Day holiday"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "VIC",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "WA",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "ACT",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "NSW",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "NT",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "QLD",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "SA",
+      "name": "Additional public holiday for Proclamation Day holiday",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Proclamation Day holiday"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "TAS",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "VIC",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "WA",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-31",
+      "state": "NT",
+      "name": "New Year's Eve",
+      "note": "from 7 pm to midnight",
+      "kind": "part-day",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 31 December: New Year's Eve (from 7 pm to midnight)"
+    },
+    {
+      "date": "2026-12-31",
+      "state": "SA",
+      "name": "New Year's Eve",
+      "note": "from 7 pm to midnight",
+      "kind": "part-day",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 31 December: New Year's Eve (from 7 pm to midnight)"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "ACT",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "NSW",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "NT",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "QLD",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "SA",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "TAS",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "VIC",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "WA",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    }
+  ],
+  "payroll": {
+    "source": "fairwork_holidays",
+    "notes": [
+      "Working a public holiday can involve extra pay, an extra day off or minimum shift lengths. The supplied source does not provide specific penalty-rate percentages.",
+      "Public holiday entitlements follow where an employee is based for work, including when they are temporarily working interstate.",
+      "A substituted public holiday is an ordinary day treated as the public holiday instead of the actual day. Check the applicable arrangements before processing payroll."
+    ],
+    "link": "https://www.fairwork.gov.au/pay-and-wages/penalty-rates-allowances-and-other-payments/penalty-rates/public-holiday-penalty-rates"
+  }
+}
+</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('page-data').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const available=new Set(data.sources.filter(s=>s.usable).map(s=>s.label));
+const holidays=data.holidays.filter(e=>available.has(e.source));
+let month=11,year=2026,state='ALL',view='calendar';
+const monthName=(y,m)=>new Date(Date.UTC(y,m,1)).toLocaleDateString('en-AU',{month:'long',year:'numeric',timeZone:'UTC'});
+const dateLabel=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-AU',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+Object.entries(data.states).forEach(([code,name])=>{const o=document.createElement('option');o.value=code;o.textContent=name+' ('+code+')';$('state').append(o)});
+$('coverage').textContent='Oct 2026–Jan 2027 · Only dates present in the supplied list are shown. Unlisted dates are not confirmed working days.';
+$('year-note').textContent=data.coverage.year_basis;
+$('snapshot-date').textContent='Source snapshot: '+new Date(data.fetched_at).toLocaleDateString('en-AU',{day:'numeric',month:'short',year:'numeric',timeZone:'Australia/Adelaide'});
+const payrollSource=data.sources.find(s=>s.label===data.payroll.source);
+if(payrollSource && payrollSource.usable){$('payroll-note').textContent=data.payroll.notes[0];$('base-note').textContent=data.payroll.notes[1];$('substitution').textContent=data.payroll.notes[2];$('payroll-link').href=data.payroll.link}else{const msg='source unavailable (HTTP '+(payrollSource?.http_code??'unknown')+')';$('payroll-note').textContent=msg;$('base-note').textContent='';$('substitution').textContent=msg;$('payroll-link').hidden=true}
+$('source-rows').innerHTML=data.sources.map(s=>'<article class="source"><div class="source-head"><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.name)+' ↗</a><span class="tag">'+(s.usable?'LOCAL SNAPSHOT':'UNAVAILABLE')+'</span></div><p>'+(s.usable?esc(s.coverage):'source unavailable (HTTP '+esc(s.http_code)+')')+'</p></article>').join('');
+function grouped(events){const groups=new Map();for(const e of events){const key=e.date+'|'+e.name+'|'+e.note;if(!groups.has(key))groups.set(key,{...e,states:[]});groups.get(key).states.push(e.state)}return [...groups.values()]}
+function showDetail(e){$('details').hidden=false;$('details').innerHTML='<h3>'+esc(e.name)+'</h3><p>'+esc(dateLabel(e.date))+'</p><p>'+e.states.map(s=>esc(data.states[s])).join(', ')+'</p><p>'+esc(e.note||'Full-day public holiday listed in the source.')+'</p><p>Source: Fair Work Ombudsman · supplied snapshot</p>';$('details').focus()}
+function render(){
+ const prefix=year+'-'+String(month+1).padStart(2,'0');const filtered=holidays.filter(e=>state==='ALL'||e.state===state);const events=grouped(filtered.filter(e=>e.date.startsWith(prefix)));
+ $('month').textContent=monthName(year,month);$('prev').disabled=year===2026&&month===9;$('next').disabled=year===2027&&month===0;
+ $('calendar-view').setAttribute('aria-pressed',view==='calendar');$('list-view').setAttribute('aria-pressed',view==='list');$('details').hidden=true;
+ const target=$('calendar-content');target.replaceChildren();
+ if(view==='calendar'){
+  const week=document.createElement('div');week.className='week';['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].forEach(d=>{const span=document.createElement('span');span.textContent=d;week.append(span)});target.append(week);
+  const grid=document.createElement('div');grid.className='grid';const offset=(new Date(Date.UTC(year,month,1)).getUTCDay()+6)%7;const days=new Date(Date.UTC(year,month+1,0)).getUTCDate();const count=Math.ceil((offset+days)/7)*7;
+  for(let i=0;i<count;i++){const n=i-offset+1;const cell=document.createElement('div');cell.className='day'+(i%7>4?' weekend':'');if(n<1||n>days){cell.classList.add('empty');grid.append(cell);continue}const date=prefix+'-'+String(n).padStart(2,'0');const matches=events.filter(e=>e.date===date);if(matches.length)cell.classList.add('has-event');cell.innerHTML='<span class="num">'+n+'</span>';for(const e of matches){const b=document.createElement('button');b.className='event '+e.kind;b.innerHTML=esc(e.name)+'<small>'+esc(e.states.join(' · '))+(e.kind==='part-day'?' · '+esc(e.note):e.kind==='regional'?' · regional':'')+'</small>';b.setAttribute('aria-label',dateLabel(e.date)+': '+e.name+'. '+e.states.join(', ')+'. '+e.note);b.onclick=()=>showDetail(e);cell.append(b)}grid.append(cell)}target.append(grid);
+ }else{const list=document.createElement('div');list.className='list';list.innerHTML=events.length?events.map(e=>'<article class="list-row"><time datetime="'+e.date+'">'+esc(new Date(e.date+'T12:00:00Z').toLocaleDateString('en-AU',{day:'numeric',month:'short',timeZone:'UTC'}))+'</time><div><h3>'+esc(e.name)+'</h3><p>'+esc(e.states.join(' · '))+' · '+esc(e.kind)+'</p>'+(e.note?'<p>'+esc(e.note)+'</p>':'')+'</div></article>').join(''):'<p class="empty-message">No holidays listed for this selection. Source coverage is partial.</p>';target.append(list)}
+ $('summary').textContent=events.length+' holiday '+(events.length===1?'entry':'entries')+' · '+(state==='ALL'?'All states & territories':data.states[state])+' · Partial source coverage';
+ const upcoming=grouped(filtered.filter(e=>e.date>=prefix+'-01')).slice(0,3);
+ $('upcoming').innerHTML=upcoming.length?upcoming.map(e=>'<div class="upcoming-item"><div class="datebadge">'+esc(new Date(e.date+'T12:00:00Z').toLocaleDateString('en-AU',{month:'short',timeZone:'UTC'}))+'<b>'+Number(e.date.slice(-2))+'</b></div><div><h3>'+esc(e.name)+'</h3><p>'+esc(e.states.join(' · '))+'</p>'+(e.note?'<p>'+esc(e.note)+'</p>':'')+'</div></div>').join(''):'<p>No further holidays listed in this snapshot.</p>';
+}
+$('state').onchange=e=>{state=e.target.value;render()};$('prev').onclick=()=>{month--;if(month<0){month=11;year--}render()};$('next').onclick=()=>{month++;if(month>11){month=0;year++}render()};$('reset').onclick=()=>{year=2026;month=11;render()};$('calendar-view').onclick=()=>{view='calendar';render()};$('list-view').onclick=()=>{view='list';render()};$('print').onclick=()=>window.print();render();
+</script>
+</body></html>

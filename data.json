@@ -1,0 +1,410 @@
+{
+  "title": "AU Public Holidays & Payroll Calendar",
+  "fetched_at": "2026-12-31T06:14:30+00:00",
+  "coverage": {
+    "start": "2026-10-22",
+    "end": "2027-01-01",
+    "note": "Partial coverage: only holidays listed in the supplied Fair Work snapshot. Dates outside this list are unknown, not confirmed ordinary working days.",
+    "year_basis": "The source links to 2026 public holidays. October–December are assigned to 2026 and the following January to 2027; the listed weekdays agree."
+  },
+  "states": {
+    "ACT": "Australian Capital Territory",
+    "NSW": "New South Wales",
+    "NT": "Northern Territory",
+    "QLD": "Queensland",
+    "SA": "South Australia",
+    "TAS": "Tasmania",
+    "VIC": "Victoria",
+    "WA": "Western Australia"
+  },
+  "sources": [
+    {
+      "label": "fairwork_holidays",
+      "url": "https://www.fairwork.gov.au/employment-conditions/public-holidays",
+      "http_code": "200",
+      "bytes": 439670,
+      "sha256": "4f83f56c7dd85e7862fadb25781a3c46845cb863141f7567b1e09d190832c9cd",
+      "usable": true,
+      "stored_bytes": 200000,
+      "local_path": "data/fairwork_holidays.bin",
+      "stored_sha256": "274160fc795ca7b869f84a870bdd7eba4143779da0c7c1442e9a0d60e8c4a94c",
+      "name": "Fair Work Ombudsman",
+      "coverage": "Holiday dates and general payroll guidance; rolling list only. Stored snapshot is truncated to 200,000 bytes."
+    },
+    {
+      "label": "australia_gov",
+      "url": "https://www.australia.gov.au/",
+      "http_code": "200",
+      "bytes": 79978,
+      "sha256": "f88bc92f6041085d55eb741b11baa5f5faf81a9260641ac98e22d91cb2e2a123",
+      "usable": true,
+      "stored_bytes": 79978,
+      "local_path": "data/australia_gov.bin",
+      "stored_sha256": "f88bc92f6041085d55eb741b11baa5f5faf81a9260641ac98e22d91cb2e2a123",
+      "name": "Australian Government / myGov",
+      "coverage": "Government services landing page; no holiday dates or payroll rates supplied."
+    }
+  ],
+  "holidays": [
+    {
+      "date": "2026-10-22",
+      "state": "TAS",
+      "name": "Royal Hobart Show",
+      "note": "only observed in certain areas of the state, including Hobart",
+      "kind": "regional",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 22 October: Royal Hobart Show (only observed in certain areas of the state, including Hobart)"
+    },
+    {
+      "date": "2026-11-02",
+      "state": "TAS",
+      "name": "Recreation Day",
+      "note": "areas of the state that don’t observe Royal Hobart Regatta",
+      "kind": "regional",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 2 November: Recreation Day (areas of the state that don’t observe Royal Hobart Regatta)"
+    },
+    {
+      "date": "2026-11-03",
+      "state": "VIC",
+      "name": "Melbourne Cup",
+      "note": "some regional areas in Victoria hold the Melbourne Cup public holiday on a different date",
+      "kind": "regional",
+      "source": "fairwork_holidays",
+      "source_text": "Tuesday 3 November: Melbourne Cup (some regional areas in Victoria hold the Melbourne Cup public holiday on a different date)"
+    },
+    {
+      "date": "2026-12-24",
+      "state": "NT",
+      "name": "Christmas Eve",
+      "note": "from 7 pm to midnight",
+      "kind": "part-day",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 24 December: Christmas Eve (from 7 pm to midnight)"
+    },
+    {
+      "date": "2026-12-24",
+      "state": "QLD",
+      "name": "Christmas Eve",
+      "note": "from 6 pm to midnight",
+      "kind": "part-day",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 24 December: Christmas Eve (from 6 pm to midnight)"
+    },
+    {
+      "date": "2026-12-24",
+      "state": "SA",
+      "name": "Christmas Eve",
+      "note": "from 7 pm to midnight",
+      "kind": "part-day",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 24 December: Christmas Eve (from 7 pm to midnight)"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "ACT",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "NSW",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "NT",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "QLD",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "SA",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "TAS",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "VIC",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-25",
+      "state": "WA",
+      "name": "Christmas Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 25 December: Christmas Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "ACT",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "NSW",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "NT",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "QLD",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "SA",
+      "name": "Proclamation Day holiday",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Proclamation Day holiday"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "VIC",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-26",
+      "state": "WA",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Saturday 26 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "ACT",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "NSW",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "NT",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "QLD",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "SA",
+      "name": "Additional public holiday for Proclamation Day holiday",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Proclamation Day holiday"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "TAS",
+      "name": "Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "VIC",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-28",
+      "state": "WA",
+      "name": "Additional public holiday for Boxing Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Monday 28 December: Additional public holiday for Boxing Day"
+    },
+    {
+      "date": "2026-12-31",
+      "state": "NT",
+      "name": "New Year's Eve",
+      "note": "from 7 pm to midnight",
+      "kind": "part-day",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 31 December: New Year's Eve (from 7 pm to midnight)"
+    },
+    {
+      "date": "2026-12-31",
+      "state": "SA",
+      "name": "New Year's Eve",
+      "note": "from 7 pm to midnight",
+      "kind": "part-day",
+      "source": "fairwork_holidays",
+      "source_text": "Thursday 31 December: New Year's Eve (from 7 pm to midnight)"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "ACT",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "NSW",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "NT",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "QLD",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "SA",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "TAS",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "VIC",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    },
+    {
+      "date": "2027-01-01",
+      "state": "WA",
+      "name": "New Year's Day",
+      "note": "",
+      "kind": "full-day",
+      "source": "fairwork_holidays",
+      "source_text": "Friday 1 January: New Year's Day"
+    }
+  ],
+  "payroll": {
+    "source": "fairwork_holidays",
+    "notes": [
+      "Working a public holiday can involve extra pay, an extra day off or minimum shift lengths. The supplied source does not provide specific penalty-rate percentages.",
+      "Public holiday entitlements follow where an employee is based for work, including when they are temporarily working interstate.",
+      "A substituted public holiday is an ordinary day treated as the public holiday instead of the actual day. Check the applicable arrangements before processing payroll."
+    ],
+    "link": "https://www.fairwork.gov.au/pay-and-wages/penalty-rates-allowances-and-other-payments/penalty-rates/public-holiday-penalty-rates"
+  }
+}

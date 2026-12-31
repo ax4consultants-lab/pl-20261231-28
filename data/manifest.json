@@ -1,0 +1,31 @@
+{
+  "idea": "PL-20261231-28",
+  "title": "AU Public Holidays & Payroll Calendar",
+  "batch_idea": "2",
+  "fetched_at": "2026-12-31T06:14:30+00:00",
+  "fetcher": "loop-host",
+  "sources": [
+    {
+      "label": "fairwork_holidays",
+      "url": "https://www.fairwork.gov.au/employment-conditions/public-holidays",
+      "http_code": "200",
+      "bytes": 439670,
+      "sha256": "4f83f56c7dd85e7862fadb25781a3c46845cb863141f7567b1e09d190832c9cd",
+      "usable": true,
+      "path": "/home/dane/ax4-loop-builds/PL-20261231-28/data/fairwork_holidays.bin",
+      "stored_bytes": 200000
+    },
+    {
+      "label": "australia_gov",
+      "url": "https://www.australia.gov.au/",
+      "http_code": "200",
+      "bytes": 79978,
+      "sha256": "f88bc92f6041085d55eb741b11baa5f5faf81a9260641ac98e22d91cb2e2a123",
+      "usable": true,
+      "path": "/home/dane/ax4-loop-builds/PL-20261231-28/data/australia_gov.bin",
+      "stored_bytes": 79978
+    }
+  ],
+  "usable_count": 2,
+  "total": 2
+}

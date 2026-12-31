@@ -1,0 +1,10 @@
+{
+  "commit": null,
+  "artifact": "index.html",
+  "sha256": "b2c66d1ea5311657446044632bc1b23729014635788bef5cbc46cc71322722a8",
+  "build_cmd": "true",
+  "test_cmd": "python3 verify.py",
+  "deploy_cmd": "mkdir -p dist && cp index.html data.json dist/",
+  "probe_cmd": "python3 verify.py",
+  "restore_cmd": "printf '%s\\n' 'BLOCKED: no prior commit exists; .git is read-only' >&2; exit 1"
+}
